@@ -24,12 +24,12 @@ from scipy.optimize import least_squares
 
 # Tickers apartados del ajuste: (motivo)
 SOSPECHOSOS = {
-    "PNDCD": "precio 21,5: amortización previa no cargada",
-    "PNXCD": "precio 110 vs. pago final 104,25: revisar VR/vencimiento",
-    "DNC3D": "vence en 3 días: TIR anualizada no comparable",
-    "DNC7D": "precio 94,3: posible amortización parcial",
-    "YMCID": "precio 94,4: posible amortización parcial",
-    "ARC1D": "VR 82,64 vs. precio 104,7: cronograma a revisar",
+    "PNDCD": "precio muy bajo: amortización previa no cargada",
+    "PNXCD": "precio mayor al pago final: revisar VR/vencimiento",
+    "DNC3D": "vence en pocos días: TIR anualizada no comparable",
+    "DNC7D": "precio bajo: posible amortización parcial",
+    "YMCID": "precio bajo: posible amortización parcial",
+    "ARC1D": "precio > VR: cronograma a revisar",
 }
 
 

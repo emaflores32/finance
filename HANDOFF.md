@@ -1,4 +1,4 @@
-# Contexto de la sesión — ONs argentinas (actualizado 2026-11-19)
+# Contexto de la sesión — ONs argentinas (actualizado 2026-11-26)
 
 Documento de traspaso: qué se hizo, qué se decidió y cómo retomar. Pensado para
 levantar el trabajo en una sesión nueva sin releer todo el historial.
@@ -20,7 +20,7 @@ levantar el trabajo en una sesión nueva sin releer todo el historial.
 | `build_on_cashflows.py` | **Nuevo**: genera y agrega cronogramas desde una planilla. Idempotente. |
 | `curva_rendimientos.py` | **Nuevo**: curva TIR vs. plazo y vs. duration (Nelson-Siegel robusto). |
 | `ON_cashflows.xlsx` | Libro maestro: **660 filas, 93 tickers**. Modificado. |
-| `tir_bonos.csv` | Última corrida: **43 series D**, precios por 100 original. Regenerable. |
+| `tir_bonos.csv` | Última corrida (26/11): **44 series D**, precios por 100 original. Regenerable. |
 | `curva_rendimientos.png` / `.csv` | Figura y tabla de la curva. Regenerables. |
 | `script finance.py` | Original, sin tocar; movido a `oldversion/` (tiene `os.chdir` y efectos globales). |
 
@@ -80,18 +80,20 @@ levantar el trabajo en una sesión nueva sin releer todo el historial.
 - **Ojo**: al guardar con openpyxl se perdieron los valores cacheados de 72
   fórmulas. El libro no tiene fórmulas, solo valores.
 
-## 6. Última corrida (19/11/2026, series D, precios por 100 original)
+## 6. Última corrida (26/11/2026, series D, precios por 100 original)
 
 ```powershell
 & C:\Users\emafl\anaconda3\python.exe script_finance_improved.py --todos --solo-d --precio-original
 ```
 
-43 bonos. Top (XIRR): `PNDCD 3.443 %` y `CAC5D 65,8 %` **no usar** (amortización
-previa no cargada), `YMCID 13,70 · DNC7D 12,84 · DNC3D 12,30 · EAC3D 11,57 ·
-GYC4D 11,18 · RUCDD 9,37 · YM44D 8,66 · MCC3D 8,40 · DNC5D 8,40 · VSCXD 8,29`.
+44 bonos. Sin precio en data912 (9): CRCJD, DNC3D, GNCXD, MGC9D, MR39D,
+MRCAD, PECID, RCCJD, RUCAD. Top (XIRR): `PNDCD 4137 %` **no usar** (falta la
+amortización previa), `DNC7D 13,63 · YMCID 13,58 · EAC3D 10,44 · RUCDD 9,97 ·
+MCC3D 9,36 · DNC5D 8,97 · GYC4D 8,95 · YM44D 8,71 · PLC7D 8,70 · MGCRD 8,58 ·
+VSCXD 8,56`.
 
-IRSA: `IRCOD 5,42 · IRCFD 3,96 · IRCJD 1,77`. CAC5D: 6,41. YM44D: 8,66 (precio
-95,60). ARC1D: −1,85 (ver §7).
+IRSA: `IRCOD 5,63 · IRCFD 3,85 · IRCJD 3,06`. CAC5D: 5,55. YM44D: 8,71
+(precio 95,50). ARC1D: −1,70 (ver §7).
 
 ## 7. Decisiones y advertencias
 
@@ -113,19 +115,19 @@ IRSA: `IRCOD 5,42 · IRCFD 3,96 · IRCJD 1,77`. CAC5D: 6,41. YM44D: 8,66 (precio
 - **Rotación NPCDO → MCC3D**: +1,22 pp con duration casi igual, pero MCC3 es ley
   local: es prima por jurisdicción, no arbitraje. No recomendada por 1,2 pp.
 
-## 8. Curva de rendimientos y duration (19/11/2026)
+## 8. Curva de rendimientos y duration (26/11/2026)
 
 `curva_rendimientos.py` lee `tir_bonos.csv`, agrega años al vencimiento y ajusta
 **Nelson-Siegel** (robusto, `soft_l1`) en dos versiones: TIR vs. plazo y TIR vs.
 duration modificada.
 
-- Bonos usados: **37 de 43**. Excluidos por rango/plazo: PNDCD, PNXCD, DNC3D.
-  Excluidos por datos dudosos (constante `SOSPECHOSOS`): YMCID, DNC7D, ARC1D.
-  Se pueden incluir con `--incluir-dudosos`.
-- Curva ajustada: 0,5 a 5,84 % · 1 a 5,96 % · 2 a 6,25 % · 3 a 6,57 % ·
-  5 a 7,17 % · 7 a 7,66 % · 10 a 8,19 %. β0 = 9,81 %, τ = 2,23.
-- Curva por duration: β0 = 12,6 %, τ = 3,31. Duración de 0,27 a 6,79 años.
-- Dispersión alta (GYC4D/EAC3D ~11 % a ~1 año); la curva es indicativa.
+- Bonos usados: **39 de 44**. Excluidos por rango/plazo: PNDCD, PNXCD (DNC3D
+  ya no cotiza). Excluidos por datos dudosos (constante `SOSPECHOSOS`): YMCID,
+  DNC7D, ARC1D. Se pueden incluir con `--incluir-dudosos`.
+- Curva ajustada: 0,5 a 6,53 % · 1 a 6,25 % · 2 a 6,25 % · 3 a 6,58 % ·
+  5 a 7,38 % · 7 a 8,01 % · 10 a 8,60 %. β0 = 10,13 %, τ = 1,42.
+- Curva por duration: β0 = 11,64 %, τ = 2,00. Rango de duración 0,25 a ~6,9 años.
+- Dispersión alta (GYC4D/EAC3D ~9-10 % a ~1 año); la curva es indicativa.
 
 ## 9. Reproducir
 
