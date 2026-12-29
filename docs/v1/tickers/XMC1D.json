@@ -6,7 +6,7 @@
     "count": 5,
     "desde": "2026-12-11",
     "hasta": "2026-12-29",
-    "ultima_actualizacion": "2026-12-29T16:45:23+00:00"
+    "ultima_actualizacion": "2026-12-29T19:54:07+00:00"
   },
   "data": [
     {
@@ -46,7 +46,7 @@
       "symbol": "XMC1D",
       "precio": 102.9,
       "tir_pct": 5.8592,
-      "volumen": 37648,
+      "volumen": 49675,
       "vr": 100.0
     }
   ]

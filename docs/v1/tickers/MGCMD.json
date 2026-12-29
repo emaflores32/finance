@@ -6,7 +6,7 @@
     "count": 5,
     "desde": "2026-12-11",
     "hasta": "2026-12-29",
-    "ultima_actualizacion": "2026-12-29T16:45:23+00:00"
+    "ultima_actualizacion": "2026-12-29T19:54:07+00:00"
   },
   "data": [
     {
@@ -44,9 +44,9 @@
     {
       "fecha": "2026-12-29",
       "symbol": "MGCMD",
-      "precio": 110.2,
-      "tir_pct": 6.1554,
-      "volumen": 44000,
+      "precio": 110.0,
+      "tir_pct": 6.2042,
+      "volumen": 84000,
       "vr": 100.0
     }
   ]

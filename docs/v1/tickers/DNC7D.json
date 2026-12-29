@@ -6,7 +6,7 @@
     "count": 5,
     "desde": "2026-12-11",
     "hasta": "2026-12-29",
-    "ultima_actualizacion": "2026-12-29T16:45:23+00:00"
+    "ultima_actualizacion": "2026-12-29T19:54:07+00:00"
   },
   "data": [
     {
@@ -44,9 +44,9 @@
     {
       "fecha": "2026-12-29",
       "symbol": "DNC7D",
-      "precio": 97.3,
-      "tir_pct": 12.024,
-      "volumen": 104800,
+      "precio": 94.8,
+      "tir_pct": 13.2059,
+      "volumen": 179200,
       "vr": 100.0
     }
   ]

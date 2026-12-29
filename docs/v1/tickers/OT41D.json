@@ -6,7 +6,7 @@
     "count": 5,
     "desde": "2026-12-11",
     "hasta": "2026-12-29",
-    "ultima_actualizacion": "2026-12-29T16:45:23+00:00"
+    "ultima_actualizacion": "2026-12-29T19:54:07+00:00"
   },
   "data": [
     {
@@ -44,9 +44,9 @@
     {
       "fecha": "2026-12-29",
       "symbol": "OT41D",
-      "precio": 102.2,
-      "tir_pct": 6.3386,
-      "volumen": 5004,
+      "precio": 102.5,
+      "tir_pct": 6.0304,
+      "volumen": 24025,
       "vr": 100.0
     }
   ]

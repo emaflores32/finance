@@ -6,7 +6,7 @@
     "count": 5,
     "desde": "2026-12-11",
     "hasta": "2026-12-29",
-    "ultima_actualizacion": "2026-12-29T16:45:23+00:00"
+    "ultima_actualizacion": "2026-12-29T19:54:07+00:00"
   },
   "data": [
     {
@@ -44,9 +44,9 @@
     {
       "fecha": "2026-12-29",
       "symbol": "IRCFD",
-      "precio": 50.41,
-      "tir_pct": 3.2537,
-      "volumen": 46371,
+      "precio": 49.7,
+      "tir_pct": 4.6131,
+      "volumen": 116798,
       "vr": 47.5
     }
   ]

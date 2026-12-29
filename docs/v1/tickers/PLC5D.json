@@ -6,7 +6,7 @@
     "count": 5,
     "desde": "2026-12-11",
     "hasta": "2026-12-29",
-    "ultima_actualizacion": "2026-12-29T16:45:23+00:00"
+    "ultima_actualizacion": "2026-12-29T19:54:07+00:00"
   },
   "data": [
     {
@@ -44,9 +44,9 @@
     {
       "fecha": "2026-12-29",
       "symbol": "PLC5D",
-      "precio": 106.15,
-      "tir_pct": 6.8387,
-      "volumen": 105000,
+      "precio": 105.6,
+      "tir_pct": 6.9863,
+      "volumen": 184000,
       "vr": 100.0
     }
   ]

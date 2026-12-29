@@ -6,7 +6,7 @@
     "count": 5,
     "desde": "2026-12-11",
     "hasta": "2026-12-29",
-    "ultima_actualizacion": "2026-12-29T16:45:23+00:00"
+    "ultima_actualizacion": "2026-12-29T19:54:07+00:00"
   },
   "data": [
     {
@@ -44,9 +44,9 @@
     {
       "fecha": "2026-12-29",
       "symbol": "PNDCD",
-      "precio": 21.34,
-      "tir_pct": 11499.1901,
-      "volumen": 0,
+      "precio": 22.74,
+      "tir_pct": 9497.7653,
+      "volumen": 14000,
       "vr": 100.0
     }
   ]

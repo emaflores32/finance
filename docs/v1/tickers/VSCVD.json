@@ -6,7 +6,7 @@
     "count": 5,
     "desde": "2026-12-11",
     "hasta": "2026-12-29",
-    "ultima_actualizacion": "2026-12-29T16:45:23+00:00"
+    "ultima_actualizacion": "2026-12-29T19:54:07+00:00"
   },
   "data": [
     {
@@ -44,9 +44,9 @@
     {
       "fecha": "2026-12-29",
       "symbol": "VSCVD",
-      "precio": 105.3,
-      "tir_pct": 7.531,
-      "volumen": 318000,
+      "precio": 105.6,
+      "tir_pct": 7.4627,
+      "volumen": 835000,
       "vr": 100.0
     }
   ]

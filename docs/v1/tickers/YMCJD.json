@@ -6,7 +6,7 @@
     "count": 5,
     "desde": "2026-12-11",
     "hasta": "2026-12-29",
-    "ultima_actualizacion": "2026-12-29T16:45:23+00:00"
+    "ultima_actualizacion": "2026-12-29T19:54:07+00:00"
   },
   "data": [
     {
@@ -44,9 +44,9 @@
     {
       "fecha": "2026-12-29",
       "symbol": "YMCJD",
-      "precio": 102.5,
-      "tir_pct": 6.9646,
-      "volumen": 102259,
+      "precio": 102.85,
+      "tir_pct": 6.8973,
+      "volumen": 148425,
       "vr": 100.0
     }
   ]

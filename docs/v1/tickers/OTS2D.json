@@ -6,7 +6,7 @@
     "count": 5,
     "desde": "2026-12-11",
     "hasta": "2026-12-29",
-    "ultima_actualizacion": "2026-12-29T16:45:23+00:00"
+    "ultima_actualizacion": "2026-12-29T19:54:07+00:00"
   },
   "data": [
     {
@@ -44,9 +44,9 @@
     {
       "fecha": "2026-12-29",
       "symbol": "OTS2D",
-      "precio": 102.6,
-      "tir_pct": 5.4463,
-      "volumen": 3868,
+      "precio": 102.8,
+      "tir_pct": 5.1905,
+      "volumen": 3915,
       "vr": 100.0
     }
   ]

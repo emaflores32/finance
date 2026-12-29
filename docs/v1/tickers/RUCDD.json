@@ -6,7 +6,7 @@
     "count": 4,
     "desde": "2026-12-16",
     "hasta": "2026-12-29",
-    "ultima_actualizacion": "2026-12-29T16:45:23+00:00"
+    "ultima_actualizacion": "2026-12-29T19:54:07+00:00"
   },
   "data": [
     {
@@ -36,9 +36,9 @@
     {
       "fecha": "2026-12-29",
       "symbol": "RUCDD",
-      "precio": 102.55,
-      "tir_pct": 9.4131,
-      "volumen": 22979,
+      "precio": 102.0,
+      "tir_pct": 9.5891,
+      "volumen": 35895,
       "vr": 100.0
     }
   ]
