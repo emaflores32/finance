@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "version": "v1",
+    "symbol": "CP36D",
+    "moneda": "USD",
+    "count": 5,
+    "desde": "2026-12-11",
+    "hasta": "2026-12-29",
+    "ultima_actualizacion": "2026-12-29T16:45:23+00:00"
+  },
+  "data": [
+    {
+      "fecha": "2026-12-11",
+      "symbol": "CP36D",
+      "precio": 100.0,
+      "tir_pct": 7.846,
+      "volumen": 7827,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-16",
+      "symbol": "CP36D",
+      "precio": 100.6,
+      "tir_pct": 7.3757,
+      "volumen": 10393,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-17",
+      "symbol": "CP36D",
+      "precio": 100.7,
+      "tir_pct": 7.2683,
+      "volumen": 42841,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-22",
+      "symbol": "CP36D",
+      "precio": 100.8,
+      "tir_pct": 7.264,
+      "volumen": 156112,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-29",
+      "symbol": "CP36D",
+      "precio": 100.95,
+      "tir_pct": 7.244,
+      "volumen": 13893,
+      "vr": 100.0
+    }
+  ]
+}

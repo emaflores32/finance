@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "version": "v1",
+    "symbol": "YMCID",
+    "moneda": "USD",
+    "count": 5,
+    "desde": "2026-12-11",
+    "hasta": "2026-12-29",
+    "ultima_actualizacion": "2026-12-29T16:45:23+00:00"
+  },
+  "data": [
+    {
+      "fecha": "2026-12-11",
+      "symbol": "YMCID",
+      "precio": 95.33,
+      "tir_pct": 13.4671,
+      "volumen": 74753,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-16",
+      "symbol": "YMCID",
+      "precio": 95.5,
+      "tir_pct": 13.5892,
+      "volumen": 375936,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-17",
+      "symbol": "YMCID",
+      "precio": 94.78,
+      "tir_pct": 13.998,
+      "volumen": 347022,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-22",
+      "symbol": "YMCID",
+      "precio": 95.5,
+      "tir_pct": 13.6978,
+      "volumen": 27027,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-29",
+      "symbol": "YMCID",
+      "precio": 77.27,
+      "tir_pct": 22.3396,
+      "volumen": 37488,
+      "vr": 100.0
+    }
+  ]
+}

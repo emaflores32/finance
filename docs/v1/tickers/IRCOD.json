@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "version": "v1",
+    "symbol": "IRCOD",
+    "moneda": "USD",
+    "count": 5,
+    "desde": "2026-12-11",
+    "hasta": "2026-12-29",
+    "ultima_actualizacion": "2026-12-29T16:45:23+00:00"
+  },
+  "data": [
+    {
+      "fecha": "2026-12-11",
+      "symbol": "IRCOD",
+      "precio": 106.15,
+      "tir_pct": 5.3529,
+      "volumen": 70641,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-16",
+      "symbol": "IRCOD",
+      "precio": 105.8,
+      "tir_pct": 5.5557,
+      "volumen": 61191,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-17",
+      "symbol": "IRCOD",
+      "precio": 106.45,
+      "tir_pct": 5.314,
+      "volumen": 35528,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-22",
+      "symbol": "IRCOD",
+      "precio": 107.05,
+      "tir_pct": 5.1148,
+      "volumen": 18658,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-29",
+      "symbol": "IRCOD",
+      "precio": 107.0,
+      "tir_pct": 5.1729,
+      "volumen": 18126,
+      "vr": 100.0
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "version": "v1",
+    "symbol": "MCC3D",
+    "moneda": "USD",
+    "count": 5,
+    "desde": "2026-12-11",
+    "hasta": "2026-12-29",
+    "ultima_actualizacion": "2026-12-29T16:45:23+00:00"
+  },
+  "data": [
+    {
+      "fecha": "2026-12-11",
+      "symbol": "MCC3D",
+      "precio": 96.11,
+      "tir_pct": 9.2069,
+      "volumen": 279611,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-16",
+      "symbol": "MCC3D",
+      "precio": 98.41,
+      "tir_pct": 8.4635,
+      "volumen": 194237,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-17",
+      "symbol": "MCC3D",
+      "precio": 97.34,
+      "tir_pct": 8.8627,
+      "volumen": 277690,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-22",
+      "symbol": "MCC3D",
+      "precio": 97.55,
+      "tir_pct": 8.827,
+      "volumen": 189276,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-29",
+      "symbol": "MCC3D",
+      "precio": 98.94,
+      "tir_pct": 8.3741,
+      "volumen": 145317,
+      "vr": 100.0
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "version": "v1",
+    "symbol": "PN41D",
+    "moneda": "USD",
+    "count": 5,
+    "desde": "2026-12-11",
+    "hasta": "2026-12-29",
+    "ultima_actualizacion": "2026-12-29T16:45:23+00:00"
+  },
+  "data": [
+    {
+      "fecha": "2026-12-11",
+      "symbol": "PN41D",
+      "precio": 104.75,
+      "tir_pct": 6.2457,
+      "volumen": 142113,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-16",
+      "symbol": "PN41D",
+      "precio": 105.4,
+      "tir_pct": 6.0265,
+      "volumen": 84821,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-17",
+      "symbol": "PN41D",
+      "precio": 105.1,
+      "tir_pct": 6.184,
+      "volumen": 103878,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-22",
+      "symbol": "PN41D",
+      "precio": 105.05,
+      "tir_pct": 6.2525,
+      "volumen": 12975,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-29",
+      "symbol": "PN41D",
+      "precio": 105.65,
+      "tir_pct": 6.0114,
+      "volumen": 66842,
+      "vr": 100.0
+    }
+  ]
+}

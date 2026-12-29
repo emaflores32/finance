@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "version": "v1",
+    "symbol": "OTS3D",
+    "moneda": "USD",
+    "count": 5,
+    "desde": "2026-12-11",
+    "hasta": "2026-12-29",
+    "ultima_actualizacion": "2026-12-29T16:45:23+00:00"
+  },
+  "data": [
+    {
+      "fecha": "2026-12-11",
+      "symbol": "OTS3D",
+      "precio": 102.8,
+      "tir_pct": 5.9103,
+      "volumen": 344,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-16",
+      "symbol": "OTS3D",
+      "precio": 102.45,
+      "tir_pct": 6.2289,
+      "volumen": 21977,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-17",
+      "symbol": "OTS3D",
+      "precio": 102.3,
+      "tir_pct": 6.3273,
+      "volumen": 25663,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-22",
+      "symbol": "OTS3D",
+      "precio": 102.6,
+      "tir_pct": 6.2004,
+      "volumen": 28577,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-29",
+      "symbol": "OTS3D",
+      "precio": 102.7,
+      "tir_pct": 6.2114,
+      "volumen": 30554,
+      "vr": 100.0
+    }
+  ]
+}

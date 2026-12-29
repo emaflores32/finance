@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "version": "v1",
+    "symbol": "PNXCD",
+    "moneda": "USD",
+    "count": 5,
+    "desde": "2026-12-11",
+    "hasta": "2026-12-29",
+    "ultima_actualizacion": "2026-12-29T16:45:23+00:00"
+  },
+  "data": [
+    {
+      "fecha": "2026-12-11",
+      "symbol": "PNXCD",
+      "precio": 108.45,
+      "tir_pct": -9.3416,
+      "volumen": 12000,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-16",
+      "symbol": "PNXCD",
+      "precio": 110.3,
+      "tir_pct": -14.146,
+      "volumen": 27000,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-17",
+      "symbol": "PNXCD",
+      "precio": 109.1,
+      "tir_pct": -11.6499,
+      "volumen": 106000,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-22",
+      "symbol": "PNXCD",
+      "precio": 109.35,
+      "tir_pct": -12.6407,
+      "volumen": 39000,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-29",
+      "symbol": "PNXCD",
+      "precio": 110.85,
+      "tir_pct": -16.7777,
+      "volumen": 16000,
+      "vr": 100.0
+    }
+  ]
+}

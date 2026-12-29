@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "version": "v1",
+    "symbol": "GYC4D",
+    "moneda": "USD",
+    "count": 5,
+    "desde": "2026-12-11",
+    "hasta": "2026-12-29",
+    "ultima_actualizacion": "2026-12-29T16:45:23+00:00"
+  },
+  "data": [
+    {
+      "fecha": "2026-12-11",
+      "symbol": "GYC4D",
+      "precio": 99.89,
+      "tir_pct": 9.3246,
+      "volumen": 792,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-16",
+      "symbol": "GYC4D",
+      "precio": 100.95,
+      "tir_pct": 8.3392,
+      "volumen": 7884,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-17",
+      "symbol": "GYC4D",
+      "precio": 101.3,
+      "tir_pct": 7.9217,
+      "volumen": 1,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-22",
+      "symbol": "GYC4D",
+      "precio": 98.75,
+      "tir_pct": 11.4475,
+      "volumen": 249,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-29",
+      "symbol": "GYC4D",
+      "precio": 99.75,
+      "tir_pct": 10.3474,
+      "volumen": 8262,
+      "vr": 100.0
+    }
+  ]
+}

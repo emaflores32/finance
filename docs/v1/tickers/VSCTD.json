@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "version": "v1",
+    "symbol": "VSCTD",
+    "moneda": "USD",
+    "count": 5,
+    "desde": "2026-12-11",
+    "hasta": "2026-12-29",
+    "ultima_actualizacion": "2026-12-29T16:45:23+00:00"
+  },
+  "data": [
+    {
+      "fecha": "2026-12-11",
+      "symbol": "VSCTD",
+      "precio": 100.95,
+      "tir_pct": 8.1861,
+      "volumen": 256000,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-16",
+      "symbol": "VSCTD",
+      "precio": 97.35,
+      "tir_pct": 8.1956,
+      "volumen": 182000,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-17",
+      "symbol": "VSCTD",
+      "precio": 97.18,
+      "tir_pct": 8.2277,
+      "volumen": 184000,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-22",
+      "symbol": "VSCTD",
+      "precio": 98.88,
+      "tir_pct": 7.9622,
+      "volumen": 145000,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-29",
+      "symbol": "VSCTD",
+      "precio": 100.0,
+      "tir_pct": 7.8026,
+      "volumen": 90000,
+      "vr": 100.0
+    }
+  ]
+}

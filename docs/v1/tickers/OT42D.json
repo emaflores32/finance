@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "version": "v1",
+    "symbol": "OT42D",
+    "moneda": "USD",
+    "count": 5,
+    "desde": "2026-12-11",
+    "hasta": "2026-12-29",
+    "ultima_actualizacion": "2026-12-29T16:45:23+00:00"
+  },
+  "data": [
+    {
+      "fecha": "2026-12-11",
+      "symbol": "OT42D",
+      "precio": 104.0,
+      "tir_pct": 7.1109,
+      "volumen": 55904,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-16",
+      "symbol": "OT42D",
+      "precio": 104.35,
+      "tir_pct": 7.0679,
+      "volumen": 50296,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-17",
+      "symbol": "OT42D",
+      "precio": 104.4,
+      "tir_pct": 7.0565,
+      "volumen": 51550,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-22",
+      "symbol": "OT42D",
+      "precio": 106.05,
+      "tir_pct": 6.4788,
+      "volumen": 2522,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-29",
+      "symbol": "OT42D",
+      "precio": 105.4,
+      "tir_pct": 6.7684,
+      "volumen": 13668,
+      "vr": 100.0
+    }
+  ]
+}

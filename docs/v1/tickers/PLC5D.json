@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "version": "v1",
+    "symbol": "PLC5D",
+    "moneda": "USD",
+    "count": 5,
+    "desde": "2026-12-11",
+    "hasta": "2026-12-29",
+    "ultima_actualizacion": "2026-12-29T16:45:23+00:00"
+  },
+  "data": [
+    {
+      "fecha": "2026-12-11",
+      "symbol": "PLC5D",
+      "precio": 105.5,
+      "tir_pct": 6.8836,
+      "volumen": 995000,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-16",
+      "symbol": "PLC5D",
+      "precio": 104.95,
+      "tir_pct": 7.0925,
+      "volumen": 238000,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-17",
+      "symbol": "PLC5D",
+      "precio": 105.35,
+      "tir_pct": 6.9905,
+      "volumen": 148000,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-22",
+      "symbol": "PLC5D",
+      "precio": 106.15,
+      "tir_pct": 6.8028,
+      "volumen": 104000,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-29",
+      "symbol": "PLC5D",
+      "precio": 106.15,
+      "tir_pct": 6.8387,
+      "volumen": 105000,
+      "vr": 100.0
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "version": "v1",
+    "symbol": "BYCHD",
+    "moneda": "USD",
+    "count": 5,
+    "desde": "2026-12-11",
+    "hasta": "2026-12-29",
+    "ultima_actualizacion": "2026-12-29T16:45:23+00:00"
+  },
+  "data": [
+    {
+      "fecha": "2026-12-11",
+      "symbol": "BYCHD",
+      "precio": 106.5,
+      "tir_pct": 5.3389,
+      "volumen": 14019,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-16",
+      "symbol": "BYCHD",
+      "precio": 106.5,
+      "tir_pct": 5.4445,
+      "volumen": 45671,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-17",
+      "symbol": "BYCHD",
+      "precio": 106.0,
+      "tir_pct": 5.7453,
+      "volumen": 17000,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-22",
+      "symbol": "BYCHD",
+      "precio": 106.5,
+      "tir_pct": 5.4989,
+      "volumen": 14000,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-29",
+      "symbol": "BYCHD",
+      "precio": 106.0,
+      "tir_pct": 5.8617,
+      "volumen": 6912,
+      "vr": 100.0
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "version": "v1",
+    "symbol": "PNDCD",
+    "moneda": "USD",
+    "count": 5,
+    "desde": "2026-12-11",
+    "hasta": "2026-12-29",
+    "ultima_actualizacion": "2026-12-29T16:45:23+00:00"
+  },
+  "data": [
+    {
+      "fecha": "2026-12-11",
+      "symbol": "PNDCD",
+      "precio": 21.43,
+      "tir_pct": 5017.3939,
+      "volumen": 15000,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-16",
+      "symbol": "PNDCD",
+      "precio": 22.17,
+      "tir_pct": 6521.3007,
+      "volumen": 125000,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-17",
+      "symbol": "PNDCD",
+      "precio": 23.0,
+      "tir_pct": 6083.2034,
+      "volumen": 5000,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-22",
+      "symbol": "PNDCD",
+      "precio": 23.0,
+      "tir_pct": 7155.9427,
+      "volumen": 0,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-29",
+      "symbol": "PNDCD",
+      "precio": 21.34,
+      "tir_pct": 11499.1901,
+      "volumen": 0,
+      "vr": 100.0
+    }
+  ]
+}

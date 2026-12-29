@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "version": "v1",
+    "symbol": "VSCXD",
+    "moneda": "USD",
+    "count": 5,
+    "desde": "2026-12-11",
+    "hasta": "2026-12-29",
+    "ultima_actualizacion": "2026-12-29T16:45:23+00:00"
+  },
+  "data": [
+    {
+      "fecha": "2026-12-11",
+      "symbol": "VSCXD",
+      "precio": 96.2,
+      "tir_pct": 8.5558,
+      "volumen": 1595000,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-16",
+      "symbol": "VSCXD",
+      "precio": 95.49,
+      "tir_pct": 8.7076,
+      "volumen": 1538000,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-17",
+      "symbol": "VSCXD",
+      "precio": 95.8,
+      "tir_pct": 8.6623,
+      "volumen": 1271000,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-22",
+      "symbol": "VSCXD",
+      "precio": 98.84,
+      "tir_pct": 8.2114,
+      "volumen": 718000,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-29",
+      "symbol": "VSCXD",
+      "precio": 99.82,
+      "tir_pct": 8.0869,
+      "volumen": 449000,
+      "vr": 100.0
+    }
+  ]
+}

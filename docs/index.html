@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>API de precios de bonos</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 720px; margin: 3rem auto; padding: 0 1rem; color: #1f2933; }
+    code { background: #f1f5f9; padding: .15rem .35rem; border-radius: 4px; }
+    a { color: #1f4e79; }
+    .muted { color: #64748b; }
+  </style>
+</head>
+<body>
+  <h1>API de precios de bonos</h1>
+  <p class="muted">Ultima actualizacion: 2026-12-29T16:45:23+00:00 &middot; 44 bonos</p>
+  <ul>
+    <li><a href="v1/precios/ultimo.json">v1/precios/ultimo.json</a> &mdash; ultima rueda (JSON)</li>
+    <li><a href="v1/precios/ultimo.csv">v1/precios/ultimo.csv</a> &mdash; ultima rueda (CSV)</li>
+    <li><a href="v1/tickers.json">v1/tickers.json</a> &mdash; indice de tickers</li>
+    <li><a href="v1/precios/2026-12-29.json">v1/precios/2026-12-29.json</a> &mdash; snapshot del dia</li>
+  </ul>
+  <p>Historico por ticker: <code>v1/tickers/&lt;SYMBOL&gt;.json</code>, por ejemplo
+     <a href="v1/tickers/GD29D.json">GD29D</a>.</p>
+  <p class="muted">Version: v1 &middot; Moneda: USD &middot; Fuente: data912</p>
+</body>
+</html>

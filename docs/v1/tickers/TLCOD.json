@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "version": "v1",
+    "symbol": "TLCOD",
+    "moneda": "USD",
+    "count": 5,
+    "desde": "2026-12-11",
+    "hasta": "2026-12-29",
+    "ultima_actualizacion": "2026-12-29T16:45:23+00:00"
+  },
+  "data": [
+    {
+      "fecha": "2026-12-11",
+      "symbol": "TLCOD",
+      "precio": 101.45,
+      "tir_pct": 6.3632,
+      "volumen": 75282,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-16",
+      "symbol": "TLCOD",
+      "precio": 102.45,
+      "tir_pct": 5.918,
+      "volumen": 189705,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-17",
+      "symbol": "TLCOD",
+      "precio": 102.35,
+      "tir_pct": 5.9829,
+      "volumen": 25653,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-22",
+      "symbol": "TLCOD",
+      "precio": 102.85,
+      "tir_pct": 5.7481,
+      "volumen": 6890,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-29",
+      "symbol": "TLCOD",
+      "precio": 103.3,
+      "tir_pct": 5.5568,
+      "volumen": 24283,
+      "vr": 100.0
+    }
+  ]
+}

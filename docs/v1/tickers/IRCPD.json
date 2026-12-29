@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "version": "v1",
+    "symbol": "IRCPD",
+    "moneda": "USD",
+    "count": 5,
+    "desde": "2026-12-11",
+    "hasta": "2026-12-29",
+    "ultima_actualizacion": "2026-12-29T16:45:23+00:00"
+  },
+  "data": [
+    {
+      "fecha": "2026-12-11",
+      "symbol": "IRCPD",
+      "precio": 101.95,
+      "tir_pct": 8.0519,
+      "volumen": 604645,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-16",
+      "symbol": "IRCPD",
+      "precio": 101.65,
+      "tir_pct": 8.1585,
+      "volumen": 673112,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-17",
+      "symbol": "IRCPD",
+      "precio": 101.7,
+      "tir_pct": 8.1531,
+      "volumen": 534670,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-22",
+      "symbol": "IRCPD",
+      "precio": 102.75,
+      "tir_pct": 7.9742,
+      "volumen": 207826,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-29",
+      "symbol": "IRCPD",
+      "precio": 105.45,
+      "tir_pct": 7.4994,
+      "volumen": 174033,
+      "vr": 100.0
+    }
+  ]
+}

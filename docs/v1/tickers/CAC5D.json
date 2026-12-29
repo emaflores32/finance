@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "version": "v1",
+    "symbol": "CAC5D",
+    "moneda": "USD",
+    "count": 5,
+    "desde": "2026-12-11",
+    "hasta": "2026-12-29",
+    "ultima_actualizacion": "2026-12-29T16:45:23+00:00"
+  },
+  "data": [
+    {
+      "fecha": "2026-12-11",
+      "symbol": "CAC5D",
+      "precio": 52.95,
+      "tir_pct": 5.7271,
+      "volumen": 29763,
+      "vr": 50.0
+    },
+    {
+      "fecha": "2026-12-16",
+      "symbol": "CAC5D",
+      "precio": 53.09,
+      "tir_pct": 5.6321,
+      "volumen": 12368,
+      "vr": 50.0
+    },
+    {
+      "fecha": "2026-12-17",
+      "symbol": "CAC5D",
+      "precio": 53.09,
+      "tir_pct": 5.6497,
+      "volumen": 4857,
+      "vr": 50.0
+    },
+    {
+      "fecha": "2026-12-22",
+      "symbol": "CAC5D",
+      "precio": 53.49,
+      "tir_pct": 4.8464,
+      "volumen": 936,
+      "vr": 50.0
+    },
+    {
+      "fecha": "2026-12-29",
+      "symbol": "CAC5D",
+      "precio": 53.12,
+      "tir_pct": 5.8017,
+      "volumen": 7406,
+      "vr": 50.0
+    }
+  ]
+}

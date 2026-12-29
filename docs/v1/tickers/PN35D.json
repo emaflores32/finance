@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "version": "v1",
+    "symbol": "PN35D",
+    "moneda": "USD",
+    "count": 5,
+    "desde": "2026-12-11",
+    "hasta": "2026-12-29",
+    "ultima_actualizacion": "2026-12-29T16:45:23+00:00"
+  },
+  "data": [
+    {
+      "fecha": "2026-12-11",
+      "symbol": "PN35D",
+      "precio": 103.8,
+      "tir_pct": 6.0896,
+      "volumen": 137226,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-16",
+      "symbol": "PN35D",
+      "precio": 103.85,
+      "tir_pct": 6.1505,
+      "volumen": 222591,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-17",
+      "symbol": "PN35D",
+      "precio": 104.5,
+      "tir_pct": 5.8976,
+      "volumen": 84655,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-22",
+      "symbol": "PN35D",
+      "precio": 104.8,
+      "tir_pct": 5.8106,
+      "volumen": 20517,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-29",
+      "symbol": "PN35D",
+      "precio": 104.6,
+      "tir_pct": 5.9366,
+      "volumen": 271111,
+      "vr": 100.0
+    }
+  ]
+}

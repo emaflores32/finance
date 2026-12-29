@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "version": "v1",
+    "symbol": "IRCJD",
+    "moneda": "USD",
+    "count": 5,
+    "desde": "2026-12-11",
+    "hasta": "2026-12-29",
+    "ultima_actualizacion": "2026-12-29T16:45:23+00:00"
+  },
+  "data": [
+    {
+      "fecha": "2026-12-11",
+      "symbol": "IRCJD",
+      "precio": 102.05,
+      "tir_pct": 6.1709,
+      "volumen": 8167,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-16",
+      "symbol": "IRCJD",
+      "precio": 103.0,
+      "tir_pct": 2.4173,
+      "volumen": 21928,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-17",
+      "symbol": "IRCJD",
+      "precio": 103.6,
+      "tir_pct": -0.4817,
+      "volumen": 48871,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-22",
+      "symbol": "IRCJD",
+      "precio": 103.2,
+      "tir_pct": 1.5703,
+      "volumen": 31512,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-29",
+      "symbol": "IRCJD",
+      "precio": 103.15,
+      "tir_pct": 2.0476,
+      "volumen": 63064,
+      "vr": 100.0
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "version": "v1",
+    "symbol": "RUCDD",
+    "moneda": "USD",
+    "count": 4,
+    "desde": "2026-12-16",
+    "hasta": "2026-12-29",
+    "ultima_actualizacion": "2026-12-29T16:45:23+00:00"
+  },
+  "data": [
+    {
+      "fecha": "2026-12-16",
+      "symbol": "RUCDD",
+      "precio": 100.75,
+      "tir_pct": 9.8836,
+      "volumen": 105547,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-17",
+      "symbol": "RUCDD",
+      "precio": 101.1,
+      "tir_pct": 9.7792,
+      "volumen": 88248,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-22",
+      "symbol": "RUCDD",
+      "precio": 101.5,
+      "tir_pct": 9.692,
+      "volumen": 13699,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-29",
+      "symbol": "RUCDD",
+      "precio": 102.55,
+      "tir_pct": 9.4131,
+      "volumen": 22979,
+      "vr": 100.0
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "version": "v1",
+    "symbol": "PN36D",
+    "moneda": "USD",
+    "count": 5,
+    "desde": "2026-12-11",
+    "hasta": "2026-12-29",
+    "ultima_actualizacion": "2026-12-29T16:45:23+00:00"
+  },
+  "data": [
+    {
+      "fecha": "2026-12-11",
+      "symbol": "PN36D",
+      "precio": 103.6,
+      "tir_pct": 6.6523,
+      "volumen": 120317,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-16",
+      "symbol": "PN36D",
+      "precio": 103.5,
+      "tir_pct": 6.7307,
+      "volumen": 113147,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-17",
+      "symbol": "PN36D",
+      "precio": 104.15,
+      "tir_pct": 6.576,
+      "volumen": 65655,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-22",
+      "symbol": "PN36D",
+      "precio": 105.0,
+      "tir_pct": 6.3911,
+      "volumen": 27116,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-29",
+      "symbol": "PN36D",
+      "precio": 104.6,
+      "tir_pct": 6.5192,
+      "volumen": 33465,
+      "vr": 100.0
+    }
+  ]
+}

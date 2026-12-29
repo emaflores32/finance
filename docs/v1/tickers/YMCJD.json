@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "version": "v1",
+    "symbol": "YMCJD",
+    "moneda": "USD",
+    "count": 5,
+    "desde": "2026-12-11",
+    "hasta": "2026-12-29",
+    "ultima_actualizacion": "2026-12-29T16:45:23+00:00"
+  },
+  "data": [
+    {
+      "fecha": "2026-12-11",
+      "symbol": "YMCJD",
+      "precio": 98.99,
+      "tir_pct": 7.5573,
+      "volumen": 224468,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-16",
+      "symbol": "YMCJD",
+      "precio": 98.99,
+      "tir_pct": 7.6048,
+      "volumen": 168951,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-17",
+      "symbol": "YMCJD",
+      "precio": 99.65,
+      "tir_pct": 7.4771,
+      "volumen": 99057,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-22",
+      "symbol": "YMCJD",
+      "precio": 101.4,
+      "tir_pct": 7.1519,
+      "volumen": 108623,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-29",
+      "symbol": "YMCJD",
+      "precio": 102.5,
+      "tir_pct": 6.9646,
+      "volumen": 102259,
+      "vr": 100.0
+    }
+  ]
+}

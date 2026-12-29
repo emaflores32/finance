@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "version": "v1",
+    "symbol": "DNC7D",
+    "moneda": "USD",
+    "count": 5,
+    "desde": "2026-12-11",
+    "hasta": "2026-12-29",
+    "ultima_actualizacion": "2026-12-29T16:45:23+00:00"
+  },
+  "data": [
+    {
+      "fecha": "2026-12-11",
+      "symbol": "DNC7D",
+      "precio": 92.9,
+      "tir_pct": 13.7299,
+      "volumen": 79900,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-16",
+      "symbol": "DNC7D",
+      "precio": 94.1,
+      "tir_pct": 13.3409,
+      "volumen": 117300,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-17",
+      "symbol": "DNC7D",
+      "precio": 94.25,
+      "tir_pct": 13.2845,
+      "volumen": 168600,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-22",
+      "symbol": "DNC7D",
+      "precio": 96.49,
+      "tir_pct": 12.3012,
+      "volumen": 34900,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-29",
+      "symbol": "DNC7D",
+      "precio": 97.3,
+      "tir_pct": 12.024,
+      "volumen": 104800,
+      "vr": 100.0
+    }
+  ]
+}

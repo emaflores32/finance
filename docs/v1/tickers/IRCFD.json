@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "version": "v1",
+    "symbol": "IRCFD",
+    "moneda": "USD",
+    "count": 5,
+    "desde": "2026-12-11",
+    "hasta": "2026-12-29",
+    "ultima_actualizacion": "2026-12-29T16:45:23+00:00"
+  },
+  "data": [
+    {
+      "fecha": "2026-12-11",
+      "symbol": "IRCFD",
+      "precio": 51.8,
+      "tir_pct": 4.2886,
+      "volumen": 59669,
+      "vr": 47.5
+    },
+    {
+      "fecha": "2026-12-16",
+      "symbol": "IRCFD",
+      "precio": 52.29,
+      "tir_pct": 3.5129,
+      "volumen": 89667,
+      "vr": 47.5
+    },
+    {
+      "fecha": "2026-12-17",
+      "symbol": "IRCFD",
+      "precio": 52.43,
+      "tir_pct": 3.2648,
+      "volumen": 35744,
+      "vr": 47.5
+    },
+    {
+      "fecha": "2026-12-22",
+      "symbol": "IRCFD",
+      "precio": 51.07,
+      "tir_pct": 1.9905,
+      "volumen": 4637,
+      "vr": 47.5
+    },
+    {
+      "fecha": "2026-12-29",
+      "symbol": "IRCFD",
+      "precio": 50.41,
+      "tir_pct": 3.2537,
+      "volumen": 46371,
+      "vr": 47.5
+    }
+  ]
+}

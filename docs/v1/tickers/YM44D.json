@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "version": "v1",
+    "symbol": "YM44D",
+    "moneda": "USD",
+    "count": 5,
+    "desde": "2026-12-11",
+    "hasta": "2026-12-29",
+    "ultima_actualizacion": "2026-12-29T16:45:23+00:00"
+  },
+  "data": [
+    {
+      "fecha": "2026-12-11",
+      "symbol": "YM44D",
+      "precio": 95.5,
+      "tir_pct": 8.7367,
+      "volumen": 686114,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-16",
+      "symbol": "YM44D",
+      "precio": 96.55,
+      "tir_pct": 8.5945,
+      "volumen": 1266158,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-17",
+      "symbol": "YM44D",
+      "precio": 97.81,
+      "tir_pct": 8.3739,
+      "volumen": 786818,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-22",
+      "symbol": "YM44D",
+      "precio": 100.35,
+      "tir_pct": 7.9509,
+      "volumen": 533322,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-29",
+      "symbol": "YM44D",
+      "precio": 99.8,
+      "tir_pct": 8.0709,
+      "volumen": 817213,
+      "vr": 100.0
+    }
+  ]
+}

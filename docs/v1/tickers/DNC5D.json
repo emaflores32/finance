@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "version": "v1",
+    "symbol": "DNC5D",
+    "moneda": "USD",
+    "count": 5,
+    "desde": "2026-12-11",
+    "hasta": "2026-12-29",
+    "ultima_actualizacion": "2026-12-29T16:45:23+00:00"
+  },
+  "data": [
+    {
+      "fecha": "2026-12-11",
+      "symbol": "DNC5D",
+      "precio": 103.9,
+      "tir_pct": 9.175,
+      "volumen": 87955,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-16",
+      "symbol": "DNC5D",
+      "precio": 103.4,
+      "tir_pct": 9.7351,
+      "volumen": 76044,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-17",
+      "symbol": "DNC5D",
+      "precio": 103.45,
+      "tir_pct": 9.7184,
+      "volumen": 108652,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-22",
+      "symbol": "DNC5D",
+      "precio": 103.7,
+      "tir_pct": 9.6343,
+      "volumen": 31041,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-29",
+      "symbol": "DNC5D",
+      "precio": 104.95,
+      "tir_pct": 8.8755,
+      "volumen": 86511,
+      "vr": 100.0
+    }
+  ]
+}

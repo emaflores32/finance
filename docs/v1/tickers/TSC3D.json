@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "version": "v1",
+    "symbol": "TSC3D",
+    "moneda": "USD",
+    "count": 5,
+    "desde": "2026-12-11",
+    "hasta": "2026-12-29",
+    "ultima_actualizacion": "2026-12-29T16:45:23+00:00"
+  },
+  "data": [
+    {
+      "fecha": "2026-12-11",
+      "symbol": "TSC3D",
+      "precio": 108.75,
+      "tir_pct": 7.1638,
+      "volumen": 482000,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-16",
+      "symbol": "TSC3D",
+      "precio": 110.0,
+      "tir_pct": 6.9067,
+      "volumen": 130000,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-17",
+      "symbol": "TSC3D",
+      "precio": 109.85,
+      "tir_pct": 6.9502,
+      "volumen": 130000,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-22",
+      "symbol": "TSC3D",
+      "precio": 110.45,
+      "tir_pct": 6.8228,
+      "volumen": 20000,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-29",
+      "symbol": "TSC3D",
+      "precio": 112.25,
+      "tir_pct": 6.4029,
+      "volumen": 110000,
+      "vr": 100.0
+    }
+  ]
+}

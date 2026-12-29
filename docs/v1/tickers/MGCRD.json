@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "version": "v1",
+    "symbol": "MGCRD",
+    "moneda": "USD",
+    "count": 5,
+    "desde": "2026-12-11",
+    "hasta": "2026-12-29",
+    "ultima_actualizacion": "2026-12-29T16:45:23+00:00"
+  },
+  "data": [
+    {
+      "fecha": "2026-12-11",
+      "symbol": "MGCRD",
+      "precio": 95.65,
+      "tir_pct": 8.5973,
+      "volumen": 2332000,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-16",
+      "symbol": "MGCRD",
+      "precio": 96.62,
+      "tir_pct": 8.4895,
+      "volumen": 481000,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-17",
+      "symbol": "MGCRD",
+      "precio": 96.65,
+      "tir_pct": 8.4882,
+      "volumen": 576000,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-22",
+      "symbol": "MGCRD",
+      "precio": 98.4,
+      "tir_pct": 8.2428,
+      "volumen": 190000,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-29",
+      "symbol": "MGCRD",
+      "precio": 100.35,
+      "tir_pct": 7.9801,
+      "volumen": 395000,
+      "vr": 100.0
+    }
+  ]
+}

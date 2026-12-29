@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "version": "v1",
+    "symbol": "MGCMD",
+    "moneda": "USD",
+    "count": 5,
+    "desde": "2026-12-11",
+    "hasta": "2026-12-29",
+    "ultima_actualizacion": "2026-12-29T16:45:23+00:00"
+  },
+  "data": [
+    {
+      "fecha": "2026-12-11",
+      "symbol": "MGCMD",
+      "precio": 108.25,
+      "tir_pct": 6.5195,
+      "volumen": 90000,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-16",
+      "symbol": "MGCMD",
+      "precio": 107.95,
+      "tir_pct": 6.6494,
+      "volumen": 289000,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-17",
+      "symbol": "MGCMD",
+      "precio": 107.7,
+      "tir_pct": 6.7163,
+      "volumen": 50000,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-22",
+      "symbol": "MGCMD",
+      "precio": 108.5,
+      "tir_pct": 6.5412,
+      "volumen": 86000,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-29",
+      "symbol": "MGCMD",
+      "precio": 110.2,
+      "tir_pct": 6.1554,
+      "volumen": 44000,
+      "vr": 100.0
+    }
+  ]
+}
