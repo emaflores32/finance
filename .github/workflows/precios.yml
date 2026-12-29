@@ -5,6 +5,11 @@ on:
   schedule:
     - cron: "0 22 * * 1-5"
   workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/precios.yml
+      - export_api.py
+      - script_finance_improved.py
 
 concurrency:
   group: precios
@@ -12,11 +17,16 @@ concurrency:
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
 
 jobs:
   actualizar:
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - name: Traer el repo
         uses: actions/checkout@v4
@@ -49,7 +59,21 @@ jobs:
           git add docs datos
           if git diff --cached --quiet; then
             echo "Sin datos nuevos; no se commitea nada."
-            exit 0
+          else
+            git commit -m "datos: precios $(date -u +%Y-%m-%d)"
+            git push
           fi
-          git commit -m "datos: precios $(date -u +%Y-%m-%d)"
-          git push
+
+      - name: Configurar GitHub Pages
+        uses: actions/configure-pages@v5
+        with:
+          enablement: true
+
+      - name: Subir artefacto de Pages
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+
+      - name: Desplegar en GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
