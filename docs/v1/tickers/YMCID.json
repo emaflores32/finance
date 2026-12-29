@@ -6,7 +6,7 @@
     "count": 5,
     "desde": "2026-12-11",
     "hasta": "2026-12-29",
-    "ultima_actualizacion": "2026-12-29T19:54:07+00:00"
+    "ultima_actualizacion": "2026-12-29T19:58:52+00:00"
   },
   "data": [
     {
@@ -46,7 +46,7 @@
       "symbol": "YMCID",
       "precio": 76.56,
       "tir_pct": 22.8412,
-      "volumen": 84201,
+      "volumen": 86843,
       "vr": 100.0
     }
   ]
