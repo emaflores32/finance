@@ -6,7 +6,7 @@
     "count": 5,
     "desde": "2026-12-11",
     "hasta": "2026-12-29",
-    "ultima_actualizacion": "2026-12-29T19:58:52+00:00"
+    "ultima_actualizacion": "2026-12-30T02:23:49+00:00"
   },
   "data": [
     {
@@ -45,7 +45,7 @@
       "fecha": "2026-12-29",
       "symbol": "CP36D",
       "precio": 100.85,
-      "tir_pct": 7.3831,
+      "tir_pct": 7.4105,
       "volumen": 91631,
       "vr": 100.0
     }

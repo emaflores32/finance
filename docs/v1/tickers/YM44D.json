@@ -6,7 +6,7 @@
     "count": 5,
     "desde": "2026-12-11",
     "hasta": "2026-12-29",
-    "ultima_actualizacion": "2026-12-29T19:58:52+00:00"
+    "ultima_actualizacion": "2026-12-30T02:23:49+00:00"
   },
   "data": [
     {
@@ -44,9 +44,9 @@
     {
       "fecha": "2026-12-29",
       "symbol": "YM44D",
-      "precio": 99.9,
-      "tir_pct": 8.0536,
-      "volumen": 1206437,
+      "precio": 100.0,
+      "tir_pct": 8.04,
+      "volumen": 1205087,
       "vr": 100.0
     }
   ]
