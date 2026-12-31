@@ -1,0 +1,365 @@
+{
+  "meta": {
+    "version": "v1",
+    "generado": "2026-12-31T02:07:24+00:00",
+    "fecha": "2026-12-30",
+    "fuente": "data912",
+    "moneda": "USD",
+    "count": 44,
+    "tipo": "snapshot"
+  },
+  "data": [
+    {
+      "fecha": "2026-12-30",
+      "symbol": "PNDCD",
+      "precio": 22.74,
+      "tir_pct": 10256.3399,
+      "volumen": 0,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-30",
+      "symbol": "YMCID",
+      "precio": 76.28,
+      "tir_pct": 23.1032,
+      "volumen": 98452,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-30",
+      "symbol": "DNC7D",
+      "precio": 96.41,
+      "tir_pct": 12.4687,
+      "volumen": 102700,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-30",
+      "symbol": "EAC3D",
+      "precio": 97.01,
+      "tir_pct": 10.6143,
+      "volumen": 8000,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-30",
+      "symbol": "GYC4D",
+      "precio": 99.8,
+      "tir_pct": 10.3527,
+      "volumen": 4915,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-30",
+      "symbol": "RUCDD",
+      "precio": 102.3,
+      "tir_pct": 9.5092,
+      "volumen": 24978,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-30",
+      "symbol": "MCC3D",
+      "precio": 98.76,
+      "tir_pct": 8.4558,
+      "volumen": 107174,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-30",
+      "symbol": "PLC7D",
+      "precio": 101.2,
+      "tir_pct": 8.0502,
+      "volumen": 373000,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-30",
+      "symbol": "VSCXD",
+      "precio": 100.15,
+      "tir_pct": 8.0441,
+      "volumen": 1246000,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-30",
+      "symbol": "DNC5D",
+      "precio": 106.2,
+      "tir_pct": 8.0346,
+      "volumen": 85936,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-30",
+      "symbol": "YM44D",
+      "precio": 100.55,
+      "tir_pct": 7.9491,
+      "volumen": 607817,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-30",
+      "symbol": "MGCRD",
+      "precio": 100.95,
+      "tir_pct": 7.8999,
+      "volumen": 624000,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-30",
+      "symbol": "VSCTD",
+      "precio": 101.9,
+      "tir_pct": 7.5037,
+      "volumen": 110000,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-30",
+      "symbol": "IRCPD",
+      "precio": 106.9,
+      "tir_pct": 7.2437,
+      "volumen": 301521,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-30",
+      "symbol": "MGCOD",
+      "precio": 105.0,
+      "tir_pct": 7.2259,
+      "volumen": 271000,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-30",
+      "symbol": "VSCVD",
+      "precio": 106.75,
+      "tir_pct": 7.2124,
+      "volumen": 764000,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-30",
+      "symbol": "TTCAD",
+      "precio": 105.7,
+      "tir_pct": 7.1899,
+      "volumen": 423000,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-30",
+      "symbol": "PLC4D",
+      "precio": 107.2,
+      "tir_pct": 7.1606,
+      "volumen": 71000,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-30",
+      "symbol": "YM34D",
+      "precio": 110.0,
+      "tir_pct": 7.104,
+      "volumen": 769199,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-30",
+      "symbol": "TLCMD",
+      "precio": 112.45,
+      "tir_pct": 6.9788,
+      "volumen": 199000,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-30",
+      "symbol": "OT42D",
+      "precio": 105.0,
+      "tir_pct": 6.933,
+      "volumen": 24175,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-30",
+      "symbol": "PLC5D",
+      "precio": 105.95,
+      "tir_pct": 6.9026,
+      "volumen": 123000,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-30",
+      "symbol": "YMCJD",
+      "precio": 103.1,
+      "tir_pct": 6.8566,
+      "volumen": 79576,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-30",
+      "symbol": "PN36D",
+      "precio": 104.35,
+      "tir_pct": 6.5894,
+      "volumen": 30171,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-30",
+      "symbol": "VSCRD",
+      "precio": 107.0,
+      "tir_pct": 6.4966,
+      "volumen": 108511,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-30",
+      "symbol": "TSC3D",
+      "precio": 113.0,
+      "tir_pct": 6.2254,
+      "volumen": 10000,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-30",
+      "symbol": "PN35D",
+      "precio": 104.0,
+      "tir_pct": 6.1932,
+      "volumen": 155890,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-30",
+      "symbol": "PN41D",
+      "precio": 105.65,
+      "tir_pct": 6.0285,
+      "volumen": 58793,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-30",
+      "symbol": "MGCMD",
+      "precio": 110.95,
+      "tir_pct": 5.982,
+      "volumen": 157000,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-30",
+      "symbol": "OT41D",
+      "precio": 102.6,
+      "tir_pct": 5.9613,
+      "volumen": 9311,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-30",
+      "symbol": "CP36D",
+      "precio": 101.95,
+      "tir_pct": 5.9147,
+      "volumen": 38563,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-30",
+      "symbol": "XMC1D",
+      "precio": 102.95,
+      "tir_pct": 5.8374,
+      "volumen": 49829,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-30",
+      "symbol": "OTS2D",
+      "precio": 102.45,
+      "tir_pct": 5.6788,
+      "volumen": 10497,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-30",
+      "symbol": "IRCOD",
+      "precio": 106.1,
+      "tir_pct": 5.5306,
+      "volumen": 65855,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-30",
+      "symbol": "VSCPD",
+      "precio": 106.8,
+      "tir_pct": 5.5248,
+      "volumen": 10274,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-30",
+      "symbol": "IRCFD",
+      "precio": 49.3,
+      "tir_pct": 5.4255,
+      "volumen": 59606,
+      "vr": 47.5
+    },
+    {
+      "fecha": "2026-12-30",
+      "symbol": "BYCHD",
+      "precio": 107.15,
+      "tir_pct": 5.1974,
+      "volumen": 25000,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-30",
+      "symbol": "TLCOD",
+      "precio": 104.0,
+      "tir_pct": 5.1818,
+      "volumen": 28653,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-30",
+      "symbol": "MGCND",
+      "precio": 102.9,
+      "tir_pct": 4.9456,
+      "volumen": 12009,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-30",
+      "symbol": "CAC5D",
+      "precio": 53.53,
+      "tir_pct": 4.8975,
+      "volumen": 9523,
+      "vr": 50.0
+    },
+    {
+      "fecha": "2026-12-30",
+      "symbol": "OTS3D",
+      "precio": 105.2,
+      "tir_pct": 4.7598,
+      "volumen": 10346,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-30",
+      "symbol": "IRCJD",
+      "precio": 103.5,
+      "tir_pct": 0.0,
+      "volumen": 1905,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-30",
+      "symbol": "ARC1D",
+      "precio": 105.75,
+      "tir_pct": -2.3734,
+      "volumen": 36000,
+      "vr": 82.64
+    },
+    {
+      "fecha": "2026-12-30",
+      "symbol": "PNXCD",
+      "precio": 109.65,
+      "tir_pct": -14.2393,
+      "volumen": 48000,
+      "vr": 100.0
+    }
+  ]
+}

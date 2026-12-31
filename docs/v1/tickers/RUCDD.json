@@ -3,10 +3,10 @@
     "version": "v1",
     "symbol": "RUCDD",
     "moneda": "USD",
-    "count": 4,
+    "count": 5,
     "desde": "2026-12-16",
-    "hasta": "2026-12-29",
-    "ultima_actualizacion": "2026-12-30T02:23:49+00:00"
+    "hasta": "2026-12-30",
+    "ultima_actualizacion": "2026-12-31T02:07:24+00:00"
   },
   "data": [
     {
@@ -39,6 +39,14 @@
       "precio": 101.7,
       "tir_pct": 9.6939,
       "volumen": 39435,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-30",
+      "symbol": "RUCDD",
+      "precio": 102.3,
+      "tir_pct": 9.5092,
+      "volumen": 24978,
       "vr": 100.0
     }
   ]

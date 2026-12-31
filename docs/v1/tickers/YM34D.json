@@ -3,10 +3,10 @@
     "version": "v1",
     "symbol": "YM34D",
     "moneda": "USD",
-    "count": 5,
+    "count": 6,
     "desde": "2026-12-11",
-    "hasta": "2026-12-29",
-    "ultima_actualizacion": "2026-12-30T02:23:49+00:00"
+    "hasta": "2026-12-30",
+    "ultima_actualizacion": "2026-12-31T02:07:24+00:00"
   },
   "data": [
     {
@@ -47,6 +47,14 @@
       "precio": 108.2,
       "tir_pct": 7.4686,
       "volumen": 597446,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-30",
+      "symbol": "YM34D",
+      "precio": 110.0,
+      "tir_pct": 7.104,
+      "volumen": 769199,
       "vr": 100.0
     }
   ]

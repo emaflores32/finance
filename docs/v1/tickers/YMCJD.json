@@ -3,10 +3,10 @@
     "version": "v1",
     "symbol": "YMCJD",
     "moneda": "USD",
-    "count": 5,
+    "count": 6,
     "desde": "2026-12-11",
-    "hasta": "2026-12-29",
-    "ultima_actualizacion": "2026-12-30T02:23:49+00:00"
+    "hasta": "2026-12-30",
+    "ultima_actualizacion": "2026-12-31T02:07:24+00:00"
   },
   "data": [
     {
@@ -47,6 +47,14 @@
       "precio": 102.85,
       "tir_pct": 6.9009,
       "volumen": 148425,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-30",
+      "symbol": "YMCJD",
+      "precio": 103.1,
+      "tir_pct": 6.8566,
+      "volumen": 79576,
       "vr": 100.0
     }
   ]

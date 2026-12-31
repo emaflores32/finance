@@ -3,10 +3,10 @@
     "version": "v1",
     "symbol": "GYC4D",
     "moneda": "USD",
-    "count": 5,
+    "count": 6,
     "desde": "2026-12-11",
-    "hasta": "2026-12-29",
-    "ultima_actualizacion": "2026-12-30T02:23:49+00:00"
+    "hasta": "2026-12-30",
+    "ultima_actualizacion": "2026-12-31T02:07:24+00:00"
   },
   "data": [
     {
@@ -47,6 +47,14 @@
       "precio": 99.75,
       "tir_pct": 10.3845,
       "volumen": 8262,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-30",
+      "symbol": "GYC4D",
+      "precio": 99.8,
+      "tir_pct": 10.3527,
+      "volumen": 4915,
       "vr": 100.0
     }
   ]

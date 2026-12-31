@@ -3,10 +3,10 @@
     "version": "v1",
     "symbol": "IRCJD",
     "moneda": "USD",
-    "count": 5,
+    "count": 6,
     "desde": "2026-12-11",
-    "hasta": "2026-12-29",
-    "ultima_actualizacion": "2026-12-30T02:23:49+00:00"
+    "hasta": "2026-12-30",
+    "ultima_actualizacion": "2026-12-31T02:07:24+00:00"
   },
   "data": [
     {
@@ -47,6 +47,14 @@
       "precio": 103.15,
       "tir_pct": 2.082,
       "volumen": 63065,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-30",
+      "symbol": "IRCJD",
+      "precio": 103.5,
+      "tir_pct": 0.0,
+      "volumen": 1905,
       "vr": 100.0
     }
   ]

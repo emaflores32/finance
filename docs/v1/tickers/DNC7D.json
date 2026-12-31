@@ -3,10 +3,10 @@
     "version": "v1",
     "symbol": "DNC7D",
     "moneda": "USD",
-    "count": 5,
+    "count": 6,
     "desde": "2026-12-11",
-    "hasta": "2026-12-29",
-    "ultima_actualizacion": "2026-12-30T02:23:49+00:00"
+    "hasta": "2026-12-30",
+    "ultima_actualizacion": "2026-12-31T02:07:24+00:00"
   },
   "data": [
     {
@@ -47,6 +47,14 @@
       "precio": 94.8,
       "tir_pct": 13.2215,
       "volumen": 179200,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-30",
+      "symbol": "DNC7D",
+      "precio": 96.41,
+      "tir_pct": 12.4687,
+      "volumen": 102700,
       "vr": 100.0
     }
   ]

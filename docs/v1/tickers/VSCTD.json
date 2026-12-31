@@ -3,10 +3,10 @@
     "version": "v1",
     "symbol": "VSCTD",
     "moneda": "USD",
-    "count": 5,
+    "count": 6,
     "desde": "2026-12-11",
-    "hasta": "2026-12-29",
-    "ultima_actualizacion": "2026-12-30T02:23:49+00:00"
+    "hasta": "2026-12-30",
+    "ultima_actualizacion": "2026-12-31T02:07:24+00:00"
   },
   "data": [
     {
@@ -47,6 +47,14 @@
       "precio": 101.0,
       "tir_pct": 7.6442,
       "volumen": 150000,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-30",
+      "symbol": "VSCTD",
+      "precio": 101.9,
+      "tir_pct": 7.5037,
+      "volumen": 110000,
       "vr": 100.0
     }
   ]
