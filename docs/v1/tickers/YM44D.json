@@ -3,10 +3,10 @@
     "version": "v1",
     "symbol": "YM44D",
     "moneda": "USD",
-    "count": 6,
+    "count": 7,
     "desde": "2026-12-11",
-    "hasta": "2026-12-30",
-    "ultima_actualizacion": "2026-12-31T02:07:24+00:00"
+    "hasta": "2026-12-31",
+    "ultima_actualizacion": "2027-01-01T02:24:21+00:00"
   },
   "data": [
     {
@@ -55,6 +55,14 @@
       "precio": 100.55,
       "tir_pct": 7.9491,
       "volumen": 607817,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-31",
+      "symbol": "YM44D",
+      "precio": 100.55,
+      "tir_pct": 7.9527,
+      "volumen": 0,
       "vr": 100.0
     }
   ]

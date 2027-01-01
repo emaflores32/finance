@@ -3,10 +3,10 @@
     "version": "v1",
     "symbol": "PNDCD",
     "moneda": "USD",
-    "count": 6,
+    "count": 7,
     "desde": "2026-12-11",
-    "hasta": "2026-12-30",
-    "ultima_actualizacion": "2026-12-31T02:07:24+00:00"
+    "hasta": "2026-12-31",
+    "ultima_actualizacion": "2027-01-01T02:24:21+00:00"
   },
   "data": [
     {
@@ -54,6 +54,14 @@
       "symbol": "PNDCD",
       "precio": 22.74,
       "tir_pct": 10256.3399,
+      "volumen": 0,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-31",
+      "symbol": "PNDCD",
+      "precio": 22.74,
+      "tir_pct": 10668.1427,
       "volumen": 0,
       "vr": 100.0
     }

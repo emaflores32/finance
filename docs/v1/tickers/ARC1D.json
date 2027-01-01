@@ -3,10 +3,10 @@
     "version": "v1",
     "symbol": "ARC1D",
     "moneda": "USD",
-    "count": 6,
+    "count": 7,
     "desde": "2026-12-11",
-    "hasta": "2026-12-30",
-    "ultima_actualizacion": "2026-12-31T02:07:24+00:00"
+    "hasta": "2026-12-31",
+    "ultima_actualizacion": "2027-01-01T02:24:21+00:00"
   },
   "data": [
     {
@@ -55,6 +55,14 @@
       "precio": 105.75,
       "tir_pct": -2.3734,
       "volumen": 36000,
+      "vr": 82.64
+    },
+    {
+      "fecha": "2026-12-31",
+      "symbol": "ARC1D",
+      "precio": 105.75,
+      "tir_pct": -2.3762,
+      "volumen": 0,
       "vr": 82.64
     }
   ]

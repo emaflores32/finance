@@ -3,10 +3,10 @@
     "version": "v1",
     "symbol": "CAC5D",
     "moneda": "USD",
-    "count": 6,
+    "count": 7,
     "desde": "2026-12-11",
-    "hasta": "2026-12-30",
-    "ultima_actualizacion": "2026-12-31T02:07:24+00:00"
+    "hasta": "2026-12-31",
+    "ultima_actualizacion": "2027-01-01T02:24:21+00:00"
   },
   "data": [
     {
@@ -55,6 +55,14 @@
       "precio": 53.53,
       "tir_pct": 4.8975,
       "volumen": 9523,
+      "vr": 50.0
+    },
+    {
+      "fecha": "2026-12-31",
+      "symbol": "CAC5D",
+      "precio": 53.53,
+      "tir_pct": 4.9135,
+      "volumen": 0,
       "vr": 50.0
     }
   ]

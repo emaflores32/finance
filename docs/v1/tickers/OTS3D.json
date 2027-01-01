@@ -3,10 +3,10 @@
     "version": "v1",
     "symbol": "OTS3D",
     "moneda": "USD",
-    "count": 6,
+    "count": 7,
     "desde": "2026-12-11",
-    "hasta": "2026-12-30",
-    "ultima_actualizacion": "2026-12-31T02:07:24+00:00"
+    "hasta": "2026-12-31",
+    "ultima_actualizacion": "2027-01-01T02:24:21+00:00"
   },
   "data": [
     {
@@ -55,6 +55,14 @@
       "precio": 105.2,
       "tir_pct": 4.7598,
       "volumen": 10346,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2026-12-31",
+      "symbol": "OTS3D",
+      "precio": 105.2,
+      "tir_pct": 4.7676,
+      "volumen": 0,
       "vr": 100.0
     }
   ]

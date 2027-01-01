@@ -1,8 +1,8 @@
 {
   "meta": {
     "version": "v1",
-    "generado": "2026-12-31T02:07:24+00:00",
-    "fecha": "2026-12-30",
+    "generado": "2027-01-01T02:24:21+00:00",
+    "fecha": "2026-12-31",
     "fuente": "data912",
     "moneda": "USD",
     "count": 44,
@@ -11,267 +11,267 @@
   "data": [
     {
       "symbol": "ARC1D",
-      "ultima_fecha": "2026-12-30",
+      "ultima_fecha": "2026-12-31",
       "ultimo_precio": 105.75,
-      "ultima_tir_pct": -2.3734
+      "ultima_tir_pct": -2.3762
     },
     {
       "symbol": "BYCHD",
-      "ultima_fecha": "2026-12-30",
+      "ultima_fecha": "2026-12-31",
       "ultimo_precio": 107.15,
-      "ultima_tir_pct": 5.1974
+      "ultima_tir_pct": 5.2062
     },
     {
       "symbol": "CAC5D",
-      "ultima_fecha": "2026-12-30",
+      "ultima_fecha": "2026-12-31",
       "ultimo_precio": 53.53,
-      "ultima_tir_pct": 4.8975
+      "ultima_tir_pct": 4.9135
     },
     {
       "symbol": "CP36D",
-      "ultima_fecha": "2026-12-30",
+      "ultima_fecha": "2026-12-31",
       "ultimo_precio": 101.95,
-      "ultima_tir_pct": 5.9147
+      "ultima_tir_pct": 5.9367
     },
     {
       "symbol": "DNC5D",
-      "ultima_fecha": "2026-12-30",
+      "ultima_fecha": "2026-12-31",
       "ultimo_precio": 106.2,
-      "ultima_tir_pct": 8.0346
+      "ultima_tir_pct": 8.0502
     },
     {
       "symbol": "DNC7D",
-      "ultima_fecha": "2026-12-30",
+      "ultima_fecha": "2026-12-31",
       "ultimo_precio": 96.41,
-      "ultima_tir_pct": 12.4687
+      "ultima_tir_pct": 12.4834
     },
     {
       "symbol": "EAC3D",
-      "ultima_fecha": "2026-12-30",
+      "ultima_fecha": "2026-12-31",
       "ultimo_precio": 97.01,
-      "ultima_tir_pct": 10.6143
+      "ultima_tir_pct": 10.6309
     },
     {
       "symbol": "GYC4D",
-      "ultima_fecha": "2026-12-30",
+      "ultima_fecha": "2026-12-31",
       "ultimo_precio": 99.8,
-      "ultima_tir_pct": 10.3527
+      "ultima_tir_pct": 10.3901
     },
     {
       "symbol": "IRCFD",
-      "ultima_fecha": "2026-12-30",
+      "ultima_fecha": "2026-12-31",
       "ultimo_precio": 49.3,
-      "ultima_tir_pct": 5.4255
+      "ultima_tir_pct": 5.4397
     },
     {
       "symbol": "IRCJD",
-      "ultima_fecha": "2026-12-30",
+      "ultima_fecha": "2026-12-31",
       "ultimo_precio": 103.5,
       "ultima_tir_pct": 0.0
     },
     {
       "symbol": "IRCOD",
-      "ultima_fecha": "2026-12-30",
+      "ultima_fecha": "2026-12-31",
       "ultimo_precio": 106.1,
-      "ultima_tir_pct": 5.5306
+      "ultima_tir_pct": 5.5367
     },
     {
       "symbol": "IRCPD",
-      "ultima_fecha": "2026-12-30",
+      "ultima_fecha": "2026-12-31",
       "ultimo_precio": 106.9,
-      "ultima_tir_pct": 7.2437
+      "ultima_tir_pct": 7.2474
     },
     {
       "symbol": "MCC3D",
-      "ultima_fecha": "2026-12-30",
+      "ultima_fecha": "2026-12-31",
       "ultimo_precio": 98.76,
-      "ultima_tir_pct": 8.4558
+      "ultima_tir_pct": 8.4639
     },
     {
       "symbol": "MGCMD",
-      "ultima_fecha": "2026-12-30",
+      "ultima_fecha": "2026-12-31",
       "ultimo_precio": 110.95,
-      "ultima_tir_pct": 5.982
+      "ultima_tir_pct": 5.9863
     },
     {
       "symbol": "MGCND",
-      "ultima_fecha": "2026-12-30",
+      "ultima_fecha": "2026-12-31",
       "ultimo_precio": 102.9,
-      "ultima_tir_pct": 4.9456
+      "ultima_tir_pct": 4.9539
     },
     {
       "symbol": "MGCOD",
-      "ultima_fecha": "2026-12-30",
+      "ultima_fecha": "2026-12-31",
       "ultimo_precio": 105.0,
-      "ultima_tir_pct": 7.2259
+      "ultima_tir_pct": 7.2292
     },
     {
       "symbol": "MGCRD",
-      "ultima_fecha": "2026-12-30",
+      "ultima_fecha": "2026-12-31",
       "ultimo_precio": 100.95,
-      "ultima_tir_pct": 7.8999
+      "ultima_tir_pct": 7.903
     },
     {
       "symbol": "OT41D",
-      "ultima_fecha": "2026-12-30",
+      "ultima_fecha": "2026-12-31",
       "ultimo_precio": 102.6,
-      "ultima_tir_pct": 5.9613
+      "ultima_tir_pct": 5.9781
     },
     {
       "symbol": "OT42D",
-      "ultima_fecha": "2026-12-30",
+      "ultima_fecha": "2026-12-31",
       "ultimo_precio": 105.0,
-      "ultima_tir_pct": 6.933
+      "ultima_tir_pct": 6.9403
     },
     {
       "symbol": "OTS2D",
-      "ultima_fecha": "2026-12-30",
+      "ultima_fecha": "2026-12-31",
       "ultimo_precio": 102.45,
-      "ultima_tir_pct": 5.6788
+      "ultima_tir_pct": 5.699
     },
     {
       "symbol": "OTS3D",
-      "ultima_fecha": "2026-12-30",
+      "ultima_fecha": "2026-12-31",
       "ultimo_precio": 105.2,
-      "ultima_tir_pct": 4.7598
+      "ultima_tir_pct": 4.7676
     },
     {
       "symbol": "PLC4D",
-      "ultima_fecha": "2026-12-30",
+      "ultima_fecha": "2026-12-31",
       "ultimo_precio": 107.2,
-      "ultima_tir_pct": 7.1606
+      "ultima_tir_pct": 7.1651
     },
     {
       "symbol": "PLC5D",
-      "ultima_fecha": "2026-12-30",
+      "ultima_fecha": "2026-12-31",
       "ultimo_precio": 105.95,
-      "ultima_tir_pct": 6.9026
+      "ultima_tir_pct": 6.9078
     },
     {
       "symbol": "PLC7D",
-      "ultima_fecha": "2026-12-30",
+      "ultima_fecha": "2026-12-31",
       "ultimo_precio": 101.2,
-      "ultima_tir_pct": 8.0502
+      "ultima_tir_pct": 8.0534
     },
     {
       "symbol": "PN35D",
-      "ultima_fecha": "2026-12-30",
+      "ultima_fecha": "2026-12-31",
       "ultimo_precio": 104.0,
-      "ultima_tir_pct": 6.1932
+      "ultima_tir_pct": 6.2002
     },
     {
       "symbol": "PN36D",
-      "ultima_fecha": "2026-12-30",
+      "ultima_fecha": "2026-12-31",
       "ultimo_precio": 104.35,
-      "ultima_tir_pct": 6.5894
+      "ultima_tir_pct": 6.5939
     },
     {
       "symbol": "PN41D",
-      "ultima_fecha": "2026-12-30",
+      "ultima_fecha": "2026-12-31",
       "ultimo_precio": 105.65,
-      "ultima_tir_pct": 6.0285
+      "ultima_tir_pct": 6.037
     },
     {
       "symbol": "PNDCD",
-      "ultima_fecha": "2026-12-30",
+      "ultima_fecha": "2026-12-31",
       "ultimo_precio": 22.74,
-      "ultima_tir_pct": 10256.3399
+      "ultima_tir_pct": 10668.1427
     },
     {
       "symbol": "PNXCD",
-      "ultima_fecha": "2026-12-30",
+      "ultima_fecha": "2026-12-31",
       "ultimo_precio": 109.65,
-      "ultima_tir_pct": -14.2393
+      "ultima_tir_pct": -14.3499
     },
     {
       "symbol": "RUCDD",
-      "ultima_fecha": "2026-12-30",
+      "ultima_fecha": "2026-12-31",
       "ultimo_precio": 102.3,
-      "ultima_tir_pct": 9.5092
+      "ultima_tir_pct": 9.5174
     },
     {
       "symbol": "TLCMD",
-      "ultima_fecha": "2026-12-30",
+      "ultima_fecha": "2026-12-31",
       "ultimo_precio": 112.45,
-      "ultima_tir_pct": 6.9788
+      "ultima_tir_pct": 6.9854
     },
     {
       "symbol": "TLCOD",
-      "ultima_fecha": "2026-12-30",
+      "ultima_fecha": "2026-12-31",
       "ultimo_precio": 104.0,
-      "ultima_tir_pct": 5.1818
+      "ultima_tir_pct": 5.1899
     },
     {
       "symbol": "TSC3D",
-      "ultima_fecha": "2026-12-30",
+      "ultima_fecha": "2026-12-31",
       "ultimo_precio": 113.0,
-      "ultima_tir_pct": 6.2254
+      "ultima_tir_pct": 6.23
     },
     {
       "symbol": "TTCAD",
-      "ultima_fecha": "2026-12-30",
+      "ultima_fecha": "2026-12-31",
       "ultimo_precio": 105.7,
-      "ultima_tir_pct": 7.1899
+      "ultima_tir_pct": 7.1948
     },
     {
       "symbol": "VSCPD",
-      "ultima_fecha": "2026-12-30",
+      "ultima_fecha": "2026-12-31",
       "ultimo_precio": 106.8,
-      "ultima_tir_pct": 5.5248
+      "ultima_tir_pct": 5.532
     },
     {
       "symbol": "VSCRD",
-      "ultima_fecha": "2026-12-30",
+      "ultima_fecha": "2026-12-31",
       "ultimo_precio": 107.0,
-      "ultima_tir_pct": 6.4966
+      "ultima_tir_pct": 6.5011
     },
     {
       "symbol": "VSCTD",
-      "ultima_fecha": "2026-12-30",
+      "ultima_fecha": "2026-12-31",
       "ultimo_precio": 101.9,
-      "ultima_tir_pct": 7.5037
+      "ultima_tir_pct": 7.5069
     },
     {
       "symbol": "VSCVD",
-      "ultima_fecha": "2026-12-30",
+      "ultima_fecha": "2026-12-31",
       "ultimo_precio": 106.75,
-      "ultima_tir_pct": 7.2124
+      "ultima_tir_pct": 7.217
     },
     {
       "symbol": "VSCXD",
-      "ultima_fecha": "2026-12-30",
+      "ultima_fecha": "2026-12-31",
       "ultimo_precio": 100.15,
-      "ultima_tir_pct": 8.0441
+      "ultima_tir_pct": 8.0473
     },
     {
       "symbol": "XMC1D",
-      "ultima_fecha": "2026-12-30",
+      "ultima_fecha": "2026-12-31",
       "ultimo_precio": 102.95,
-      "ultima_tir_pct": 5.8374
+      "ultima_tir_pct": 5.8569
     },
     {
       "symbol": "YM34D",
-      "ultima_fecha": "2026-12-30",
+      "ultima_fecha": "2026-12-31",
       "ultimo_precio": 110.0,
-      "ultima_tir_pct": 7.104
+      "ultima_tir_pct": 7.1082
     },
     {
       "symbol": "YM44D",
-      "ultima_fecha": "2026-12-30",
+      "ultima_fecha": "2026-12-31",
       "ultimo_precio": 100.55,
-      "ultima_tir_pct": 7.9491
+      "ultima_tir_pct": 7.9527
     },
     {
       "symbol": "YMCID",
-      "ultima_fecha": "2026-12-30",
+      "ultima_fecha": "2026-12-31",
       "ultimo_precio": 76.28,
-      "ultima_tir_pct": 23.1032
+      "ultima_tir_pct": 23.1344
     },
     {
       "symbol": "YMCJD",
-      "ultima_fecha": "2026-12-30",
+      "ultima_fecha": "2026-12-31",
       "ultimo_precio": 103.1,
-      "ultima_tir_pct": 6.8566
+      "ultima_tir_pct": 6.8602
     }
   ]
 }
