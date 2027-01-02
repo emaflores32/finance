@@ -3,10 +3,10 @@
     "version": "v1",
     "symbol": "YMCID",
     "moneda": "USD",
-    "count": 7,
+    "count": 8,
     "desde": "2026-12-11",
-    "hasta": "2026-12-31",
-    "ultima_actualizacion": "2027-01-01T02:24:21+00:00"
+    "hasta": "2027-01-01",
+    "ultima_actualizacion": "2027-01-02T02:24:55+00:00"
   },
   "data": [
     {
@@ -62,6 +62,14 @@
       "symbol": "YMCID",
       "precio": 76.28,
       "tir_pct": 23.1344,
+      "volumen": 0,
+      "vr": 100.0
+    },
+    {
+      "fecha": "2027-01-01",
+      "symbol": "YMCID",
+      "precio": 76.28,
+      "tir_pct": 23.1657,
       "volumen": 0,
       "vr": 100.0
     }
